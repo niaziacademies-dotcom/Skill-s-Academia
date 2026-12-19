@@ -1,0 +1,6 @@
+{
+  "name": "Skill's Academia ABC Adventure",
+  "description": "A colorful 3D-style Montessori & KG alphabet learning adventure with 26 A-to-Z mini-games and 10 bonus workbook activities featuring SkillFul Boy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

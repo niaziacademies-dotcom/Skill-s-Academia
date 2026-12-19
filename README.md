@@ -1,11 +1,15 @@
-<div align="center">
+# Skill's Academia ABC Adventure - A to Z
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Interactive Montessori & KG alphabet learning game for **Skill's Academia School** featuring **SkillFul Boy**, 26 A–Z mini-games, and 10 Bonus Workbook activities with the ABC Champion Certificate.
 
-  <h1>Built with AI Studio</h2>
+## How to Get Your Free Live Game Link on GitHub Pages
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1. Open your repository on **GitHub**.
+2. Click **Settings** (top tab).
+3. In the left menu, click **Pages**.
+4. Under **Build and deployment → Source**, select **GitHub Actions**.
+5. Wait 1–2 minutes (you can watch progress under the **Actions** tab).
+6. Refresh **Settings → Pages** — your live link will appear at the top:
+   `https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/`
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+Share that link with parents and students! Every time you update and sync to GitHub, the live game updates automatically.
